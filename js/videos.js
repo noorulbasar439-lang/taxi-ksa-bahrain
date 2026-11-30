@@ -26,7 +26,7 @@ const VIDEOS = {
     fordExpedition: "ford_expedition_e1vs3k",
     suburban: "suburban_plxnyj",
     tahoe: "tahoe_wwkopf",
-    fortuner: ID("fortuner")
+    fortuner: "fortuner_psliyv"
   },
 
   destinations: {
