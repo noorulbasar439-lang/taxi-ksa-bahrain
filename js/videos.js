@@ -21,7 +21,7 @@ const VIDEOS = {
   },
 
   fleet: {
-    gmcYukon: ID("gmc_yukon"),
+    gmcYukon: "gmc_yukon_zj5gpp",
     gmcYukonXL: ID("gmc_yukon_xl"),
     fordExpedition: ID("ford_expedition"),
     suburban: ID("suburban"),
