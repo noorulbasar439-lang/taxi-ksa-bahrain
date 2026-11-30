@@ -25,7 +25,7 @@ const VIDEOS = {
     gmcYukonXL: "gmc_yukon_xl_vgfewg",
     fordExpedition: "ford_expedition_e1vs3k",
     suburban: "suburban_plxnyj",
-    tahoe: ID("tahoe"),
+    tahoe: "tahoe_wwkopf",
     fortuner: ID("fortuner")
   },
 
@@ -38,12 +38,12 @@ const VIDEOS = {
   },
 
   pageHeroes: {
-    about: ID("about_hero"),
+    about: "luxury-city-tours_ezvgzv",
     services: "saudi-transfers_cwcgnx",
-    fleet: ID("fleet_hero"),
-    destinations: ID("destinations_hero"),
-    contact: ID("contact_hero"),
-    booking: ID("booking_hero")
+    fleet: "saudi-to-bahrain_wqarlb",
+    destinations: "airport-transfers_dcnvuo",
+    contact: "private-chauffeur_s5uyco",
+    booking: "bahrain-to-saudia_rdyfdo"
   }
 };
 function videoUrl(key){
