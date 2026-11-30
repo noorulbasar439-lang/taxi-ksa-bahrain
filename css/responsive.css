@@ -6,3 +6,20 @@
  .hc{padding-bottom:9vh}.sub{font-size:1rem}.hero{min-height:88svh}
 }
 @media(max-width:540px){.logo{font-size:1.15rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.vcard{aspect-ratio:3/4}.ov{padding:1rem}.ov h3{font-size:1.35rem}.ov p{font-size:.78rem}.rlab{gap:.6rem}.rlab small{font-size:.7rem}.btn{padding:.8rem 1.25rem}}
+
+/* Hero Explore Services Button */
+.hero .ctas a.btn.ghost {
+    color: #F8F5EF;
+    background: rgba(15, 23, 42, 0.45);
+    border: 1px solid #B58A45;
+    opacity: 1;
+    transition: all 0.35s ease;
+}
+
+.hero .ctas a.btn.ghost:hover {
+    color: #0F172A;
+    background: #B58A45;
+    border-color: #B58A45;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(181, 138, 69, 0.25);
+}
