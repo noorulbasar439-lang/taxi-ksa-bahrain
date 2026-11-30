@@ -47,3 +47,21 @@ footer a,footer span{display:block;color:#c4bcae;font-size:.9rem}footer a:hover{
 .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px #25D36655;animation:pulse 2.8s infinite}
 @keyframes pulse{50%{transform:scale(1.07)}}
 @media(prefers-reduced-motion:reduce){*{animation:none;transition:none;scroll-behavior:auto}}
+
+/* Hero secondary button - Explore Services */
+.hero .btn-outline,
+.hero a.btn-secondary {
+    color: #F8F5EF;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid #B58A45;
+    transition: all 0.35s ease;
+}
+
+.hero .btn-outline:hover,
+.hero a.btn-secondary:hover {
+    color: #111111;
+    background: #B58A45;
+    border-color: #B58A45;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(181, 138, 69, 0.25);
+}
