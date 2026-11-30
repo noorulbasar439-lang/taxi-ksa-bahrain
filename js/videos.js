@@ -1,6 +1,6 @@
 /* CENTRAL VIDEO CONFIG. 1) Upload videos to Cloudinary 2) set CLOUD_NAME 3) replace every "REPLACE_..." with your video public ID (no .mp4).
    All REPLACE_ values are PLACEHOLDERS, not working URLs. Until replaced, cards show a gold/black fallback. */
-const CLOUD_NAME="YOUR_CLOUD_NAME";
+const CLOUD_NAME="ihusl4or";
 const SITE={whatsapp:"966599502847",phone:"+966 59 950 2847",generalMsg:"Hello, I would like to book a transfer."}; // verified on taxiksaandbahrain.com
 const TRANSFORM="q_auto,f_auto,w_1280"; // Cloudinary delivery optimisation
 const ID=n=>"REPLACE_"+n;
