@@ -30,11 +30,11 @@ const VIDEOS = {
   },
 
   destinations: {
-    manama: ID("manama"),
-    doha: ID("doha"),
-    dubai: ID("dubai"),
-    kuwait: ID("kuwait"),
-    riyadh: ID("riyadh")
+    manama: "bahrain-transfers_qhjwki",
+    doha: "doha_ohr47v",
+    dubai: "dubai_pqjw8a",
+    kuwait: "kuwait_diulyf",
+    riyadh: "riyadh_ppkif5"
   },
 
   pageHeroes: {
