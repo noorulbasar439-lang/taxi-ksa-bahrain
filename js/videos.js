@@ -46,3 +46,15 @@ const VIDEOS = {
     booking: ID("booking_hero")
   }
 };
+function videoUrl(key){
+  const v=key.split(".").reduce(
+    (o,k)=>o&&o[k],
+    key in VIDEOS.pageHeroes
+      ? {[key]:VIDEOS.pageHeroes[key]}
+      : VIDEOS
+  );
+
+  if(typeof v!=="string" || CLOUD_NAME==="YOUR_CLOUD_NAME") return null;
+
+  return `https://res.cloudinary.com/${CLOUD_NAME}/video/upload/${TRANSFORM}/${v}.mp4`;
+}
