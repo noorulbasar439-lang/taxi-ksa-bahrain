@@ -24,7 +24,7 @@ const VIDEOS = {
     gmcYukon: "gmc_yukon_zj5gpp",
     gmcYukonXL: "gmc_yukon_xl_vgfewg",
     fordExpedition: "ford_expedition_e1vs3k",
-    suburban: ID("suburban"),
+    suburban: "suburban_plxnyj",
     tahoe: ID("tahoe"),
     fortuner: ID("fortuner")
   },
